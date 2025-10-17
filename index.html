@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .img1 {
+        width: 100%;
+        
+        }
+        .img2 {
+            width: 50%;
+            position: absolute;
+            top: 70%;
+            left: 20%;
+            transform: translate(-50%, -50%);
+            position:absolute;
+        }
+        .signal {
+            position: absolute;
+            top: 40%;
+            left: 80%;
+            width: 80px;
+            padding: 10px;
+            background: black;
+            border-radius: 10px;
+            text-align: center;
+}
+.light {
+  width: 50px;
+  height: 50px;
+  margin: 10px auto;
+  border-radius: 50%;
+  background: gray;
+}
+.red {
+  animation: redBlink 6s infinite;
+}
+.green {
+  animation: greenBlink 6s infinite;
+}
+@keyframes redBlink {
+  0%, 50% { background: red; }
+  51%, 100% { background: gray; }
+}
+@keyframes greenBlink {
+  0%, 50% { background: gray; }
+  51%, 100% { background: green; }
+}
+
+
+    </style>
+</head>
+<body>
+    <div>
+    <img class="img1" src="m1.jpg">
+    <div id="game">
+        <img id="img2" class="img2" src="download.png">
+        <button id="start" onclick="start()">Start car</button>
+        <button id="stop" onclick="stop()" >Stop car</button>
+
+    </div>
+    <div class="signal">
+  <div class="light red" id="red"></div>
+  <div class="light green"></div>
+</div>
+
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
